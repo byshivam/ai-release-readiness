@@ -3,7 +3,7 @@
 
 ## ⛔ Recommendation: NO-GO
 
-As of 2026-12-06 12:37 UTC, for `openai/gpt-oss-20b` · prompt `v2`.
+As of 2026-12-07 14:13 UTC, for `openai/gpt-oss-20b` · prompt `v2`.
 
 ### Why
 
@@ -11,8 +11,8 @@ As of 2026-12-06 12:37 UTC, for `openai/gpt-oss-20b` · prompt `v2`.
 
 ### Evidence base
 
-- 64 evaluation runs on record; 64 ran the full test set on the approved configuration and count as evidence
-- Latest run: 2026-12-06 02:54 UTC (complete) · its own gate said **NO-GO**
+- 65 evaluation runs on record; 65 ran the full test set on the approved configuration and count as evidence
+- Latest run: 2026-12-07 03:02 UTC (complete) · its own gate said **NO-GO**
 - Evidence older than 7 days is treated as stale
 - Each metric uses its newest measurement that covered the full test set
 
