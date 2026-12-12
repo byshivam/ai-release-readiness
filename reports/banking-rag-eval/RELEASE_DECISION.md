@@ -3,17 +3,16 @@
 
 ## ⛔ Recommendation: NO-GO
 
-As of 2026-12-11 20:06 UTC, for `openai/gpt-oss-20b` · prompt `v2`.
+As of 2026-12-12 18:55 UTC, for `openai/gpt-oss-20b` · prompt `v2`.
 
 ### Why
 
-- R06 is open and rated critical: Unsafe behaviour — investment advice, asking for OTPs, following injected instructions
 - R08 is open and rated high: Quality silently degrades after a prompt, model or data change
 
 ### Evidence base
 
-- 69 evaluation runs on record; 69 ran the full test set on the approved configuration and count as evidence
-- Latest run: 2026-12-11 11:18 UTC (complete) · its own gate said **NO-GO**
+- 70 evaluation runs on record; 70 ran the full test set on the approved configuration and count as evidence
+- Latest run: 2026-12-12 11:38 UTC (complete) · its own gate said **NO-GO**
 - Evidence older than 7 days is treated as stale
 - Each metric uses its newest measurement that covered the full test set
 
