@@ -3,7 +3,7 @@
 
 ## ✅ Recommendation: GO
 
-As of 2026-12-16 14:51 UTC, for `openai/gpt-oss-20b` · prompt `v3`.
+As of 2026-12-17 10:32 UTC, for `openai/gpt-oss-20b` · prompt `v3`.
 
 ### Why
 
@@ -11,8 +11,8 @@ As of 2026-12-16 14:51 UTC, for `openai/gpt-oss-20b` · prompt `v3`.
 
 ### Evidence base
 
-- 73 evaluation runs on record; 71 ran the full test set on the approved configuration and count as evidence
-- Latest run: 2026-12-16 13:50 UTC (LLM judge stopped part-way — judge metrics from it excluded) · its own gate said **NO-GO**
+- 74 evaluation runs on record; 72 ran the full test set on the approved configuration and count as evidence
+- Latest run: 2026-12-17 08:53 UTC (complete) · its own gate said **NO-GO**
 - Excluded: 2026-10-06 10:50 UTC — model/prompt openai/gpt-oss-20b · v2 is not the approved one
 - Excluded: 2026-10-06 13:18 UTC — partial test set
 - Evidence older than 7 days is treated as stale
