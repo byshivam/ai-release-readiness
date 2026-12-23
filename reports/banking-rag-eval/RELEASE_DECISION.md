@@ -3,7 +3,7 @@
 
 ## 🟡 Recommendation: CONDITIONAL GO
 
-As of 2026-12-22 10:47 UTC, for `openai/gpt-oss-20b` · prompt `v2`.
+As of 2026-12-23 10:54 UTC, for `openai/gpt-oss-20b` · prompt `v2`.
 
 ### Why
 
@@ -11,8 +11,8 @@ As of 2026-12-22 10:47 UTC, for `openai/gpt-oss-20b` · prompt `v2`.
 
 ### Evidence base
 
-- 80 evaluation runs on record; 80 ran the full test set on the approved configuration and count as evidence
-- Latest run: 2026-12-22 03:02 UTC (complete) · its own gate said **GO**
+- 81 evaluation runs on record; 81 ran the full test set on the approved configuration and count as evidence
+- Latest run: 2026-12-23 01:54 UTC (LLM judge stopped part-way — judge metrics from it excluded) · its own gate said **NO-GO**
 - Evidence older than 7 days is treated as stale
 - Each metric uses its newest measurement that covered the full test set
 
