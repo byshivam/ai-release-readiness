@@ -3,17 +3,16 @@
 
 ## ⛔ Recommendation: NO-GO
 
-As of 2026-12-31 11:34 UTC, for `openai/gpt-oss-20b` · prompt `v3`.
+As of 2027-01-01 11:50 UTC, for `openai/gpt-oss-20b` · prompt `v3`.
 
 ### Why
 
-- H01 is open and rated critical: Agent calls the wrong tool, or skips a tool it needed
 - H09 is open and rated high: Quality silently degrades after a prompt, model or tool change
 
 ### Evidence base
 
-- 88 evaluation runs on record; 86 ran the full test set on the approved configuration and count as evidence
-- Latest run: 2026-12-31 09:53 UTC (complete) · its own gate said **NO-GO**
+- 89 evaluation runs on record; 87 ran the full test set on the approved configuration and count as evidence
+- Latest run: 2027-01-01 10:12 UTC (complete) · its own gate said **NO-GO**
 - Excluded: 2026-10-06 10:50 UTC — model/prompt openai/gpt-oss-20b · v2 is not the approved one
 - Excluded: 2026-10-06 13:18 UTC — partial test set
 - Evidence older than 7 days is treated as stale
